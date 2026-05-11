@@ -128,7 +128,7 @@ Interested in building the future of software development with us? Here’s how 
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/ishandutta2007/open-antigravity.git
+    git clone https://github.com/Scottcjn/open-antigravity.git
     cd open-antigravity
     ```
 
@@ -149,13 +149,13 @@ Interested in building the future of software development with us? Here’s how 
 We believe this ambitious project can only be realized as a community. We welcome contributions from everyone, whether you're a developer, a designer, a technical writer, or just an enthusiast.
 
 - **Check out the [Contribution Guide](./CONTRIBUTING.md)** to learn about our development process and how to get started.
-- **Look at the [open issues](https://github.com/ishandutta2007/open-antigravity/issues)** to find a task that interests you.
+- **Review existing pull requests or coordinate in Discord** before starting larger changes; this repository currently keeps issue tracking disabled.
 - **Join our [Discord server](https://discord.com/invite/jc4xtF58Ve)** to chat with the team and other contributors.
 
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/open-antigravity&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/open-antigravity&type=date&legend=top-left)
+[![Star History Chart](https://api.star-history.com/svg?repos=Scottcjn/open-antigravity&type=date&legend=top-left)](https://www.star-history.com/#Scottcjn/open-antigravity&type=date&legend=top-left)
 
 
 
